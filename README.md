@@ -47,3 +47,5 @@ Data includes booking details, revenue figures, occupancy rates, and customer pr
 🎨 Custom Visuals & Conditional Formatting – Better data storytelling
 
 📸 Dashboard Preview
+
+https://github.com/sakshamsagar/Revenue_Insight_Hospitality/blob/main/Hospitality%20Revenue%20Screenshot.png
